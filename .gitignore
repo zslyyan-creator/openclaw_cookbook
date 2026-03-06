@@ -1,0 +1,10 @@
+.DS_Store
+book/
+node_modules/
+*.log
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
